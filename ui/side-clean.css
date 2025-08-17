@@ -1,0 +1,4 @@
+
+/* side-clean.css — hide any side menus & toggles */
+#sideMenu, .side-menu, #leftMenu, #rightMenu, #drawerMenu { display:none !important; }
+#menuToggle, .menu-btn, .hamburger, .hamburger-mini, .card-hamburger { display:none !important; }
